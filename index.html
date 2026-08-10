@@ -47,6 +47,10 @@
   button{background:var(--button);color:oklch(98% 0.006 60);border:none;padding:14px;border-radius:4px;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;font-weight:600;transition:background .15s;}
   button:hover{background:var(--button-dark);}
   .direct{text-align:center;font-size:13px;color:var(--label);margin-top:24px;}
+  .notice{display:flex;gap:12px;align-items:flex-start;background:oklch(97% 0.02 40);border:1px solid var(--blush);border-left:3px solid var(--rose);border-radius:6px;padding:14px 16px;margin-bottom:20px;}
+  .notice svg{flex:none;margin-top:1px;}
+  .notice p{margin:0;font-size:13px;line-height:1.65;color:var(--muted);}
+  .notice strong{color:var(--wine);font-weight:600;}
   .thanks{text-align:center;padding:24px 0;}
   .thanks h2{font-family:'Cormorant Garamond',serif;font-size:30px;margin:0 0 10px;font-weight:500;}
   .thanks p{font-size:15px;line-height:1.7;color:var(--muted);margin:0;}
@@ -88,6 +92,12 @@
     </section>
 
     <section class="form-wrap">
+      <div class="notice" id="notice" role="status">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="oklch(72% 0.1 20)" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/><line x1="12" y1="7.5" x2="12" y2="13"/><line x1="12" y1="16.5" x2="12" y2="16.5"/>
+        </svg>
+        <p><strong>Fixed:</strong> a bug kept the form from delivering inquiries before <strong>August 7, 2026</strong>. If you reached out before then and haven't heard back, I never received it — please send it again below. Sorry for the trouble!</p>
+      </div>
       <div class="card">
         <div id="form-view">
           <h2>Let's plan your gathering!</h2>
@@ -132,6 +142,7 @@
       try {
         const res = await fetch(endpoint, { method:'POST', body:new FormData(form), headers:{Accept:'application/json'} });
         if (res.ok) {
+          document.getElementById('notice').style.display = 'none';
           document.getElementById('form-view').style.display = 'none';
           document.getElementById('thanks-view').style.display = 'block';
         } else { form.submit(); }
