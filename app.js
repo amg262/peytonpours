@@ -214,8 +214,11 @@
     });
   }
 
+  /* Everything except the dialog itself, so anything added to <body> later is
+     covered too. */
   function setInert(on) {
-    $$('body > header, body > main, body > footer').forEach(function (el) {
+    Array.prototype.forEach.call(document.body.children, function (el) {
+      if (el === modal) return;
       if ('inert' in el) el.inert = on; else el.setAttribute('aria-hidden', on ? 'true' : 'false');
     });
   }
@@ -243,7 +246,12 @@
     document.body.style.overflow = '';
     setInert(false);
     if (lastFocus && lastFocus.focus) lastFocus.focus();
-    if (pop !== false && history.state && history.state.ppEvent === wasOpen) history.back();
+    if (pop !== false && history.state && history.state.ppEvent === wasOpen) { history.back(); return; }
+    /* Opened straight from a shared #event= link, so there's no history entry to
+       pop — drop the hash by hand or the modal reopens on the next reload. */
+    if (/(?:^|[#&])event=/.test(location.hash)) {
+      history.replaceState(history.state, '', location.pathname + location.search);
+    }
   }
 
   if (modal) {
