@@ -4,64 +4,35 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Peyton Pours · Private Bartending — Lake Country</title>
-<meta name="description" content="Thoughtful, detail-driven private bar service for dinners, showers, and intimate gatherings in the Lake Country area. Request a custom quote.">
+<meta name="description" content="Thoughtful, detail-driven private bar service for dinners, showers, and intimate gatherings in the Lake Country area. See past parties, menus and signage — then request a custom quote.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Peyton Pours · Private Bartending">
+<meta property="og:description" content="White-glove bar service for private parties in the Lake Country area. Custom menus, signage, and signature pours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --cream:oklch(96% 0.01 60);
-    --card:oklch(99% 0.006 60);
-    --blush:oklch(85% 0.06 22);
-    --rose:oklch(72% 0.1 20);
-    --wine:oklch(52% 0.2 8);
-    --wine-dark:oklch(44% 0.2 8);
-    --button:oklch(62% 0.19 8);
-    --button-dark:oklch(53% 0.19 8);
-    --plum:oklch(30% 0.012 265);
-    --muted:oklch(38% 0.06 20);
-    --label:oklch(50% 0.09 20);
-    --olive:oklch(72% 0.1 130);
-    --border:oklch(88% 0.02 40);
-    --yellow:oklch(86% 0.15 95);
-  }
-  *{box-sizing:border-box;}
-  body{margin:0;background:var(--cream);color:var(--plum);font-family:'Work Sans',sans-serif;-webkit-font-smoothing:antialiased;}
-  a{color:var(--wine);text-decoration:none;}
-  a:hover{color:var(--wine-dark);}
-  input,textarea{font-family:'Work Sans',sans-serif;}
-  input:focus,textarea:focus{outline:none;border-color:var(--wine);}
-  input::placeholder,textarea::placeholder{color:oklch(62% 0.04 30);}
-  .hero{max-width:640px;margin:0 auto;padding:96px 32px 56px;text-align:center;}
-  .wordmark{font-family:'Cormorant Garamond',serif;font-size:52px;line-height:1.05;margin-bottom:8px;}
-  .tagline{font-size:12px;letter-spacing:0.22em;color:var(--wine);text-transform:uppercase;margin-bottom:28px;}
-  .lede{font-size:17px;line-height:1.75;color:var(--muted);}
-  .form-wrap{max-width:520px;margin:0 auto;padding:0 32px 96px;}
-  .card{background:var(--card);border-radius:8px;padding:40px;box-shadow:0 1px 3px rgba(0,0,0,0.06);border:1px solid oklch(92% 0.015 40);}
-  .card h2{font-family:'Cormorant Garamond',serif;font-size:26px;margin:0 0 20px;font-weight:500;}
-  form{display:flex;flex-direction:column;gap:16px;}
-  .row{display:flex;gap:12px;}
-  input,textarea{flex:1;min-width:0;width:100%;padding:12px 14px;font-size:14px;border:1px solid var(--border);border-radius:4px;background:oklch(98% 0.006 60);color:var(--plum);}
-  textarea{resize:vertical;}
-  button{background:var(--button);color:oklch(98% 0.006 60);border:none;padding:14px;border-radius:4px;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;font-weight:600;transition:background .15s;}
-  button:hover{background:var(--button-dark);}
-  .direct{text-align:center;font-size:13px;color:var(--label);margin-top:24px;}
-  .notice{display:flex;gap:12px;align-items:flex-start;background:oklch(97% 0.02 40);border:1px solid var(--blush);border-left:3px solid var(--rose);border-radius:6px;padding:14px 16px;margin-bottom:20px;}
-  .notice svg{flex:none;margin-top:1px;}
-  .notice p{margin:0;font-size:13px;line-height:1.65;color:var(--muted);}
-  .notice strong{color:var(--wine);font-weight:600;}
-  .thanks{text-align:center;padding:24px 0;}
-  .thanks h2{font-family:'Cormorant Garamond',serif;font-size:30px;margin:0 0 10px;font-weight:500;}
-  .thanks p{font-size:15px;line-height:1.7;color:var(--muted);margin:0;}
-  footer{padding:24px 32px;text-align:center;font-size:12px;color:var(--plum);}
-  @media(max-width:480px){.wordmark{font-size:42px;}.hero{padding-top:72px;}.row{flex-direction:column;}}
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-mark" href="#top">Peyton Pours</a>
+      <nav aria-label="Sections">
+        <a href="#calendar">Calendar</a>
+        <a href="#log">Pour Log</a>
+        <a href="#service">The Service</a>
+        <a class="nav-cta" href="#inquire">Inquire</a>
+      </nav>
+    </div>
+  </header>
+
   <main>
+
+    <!-- ---------- Hero ---------- -->
     <section class="hero">
-      <svg width="122" height="146" viewBox="0 0 150 180" style="margin-bottom:20px;filter:drop-shadow(0 6px 8px rgba(0,0,0,0.18));" aria-hidden="true">
+      <svg class="hero-glass" width="122" height="146" viewBox="0 0 150 180" aria-hidden="true">
         <defs>
           <linearGradient id="liqSI" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="oklch(86% 0.11 10)"/><stop offset="1" stop-color="oklch(68% 0.17 6)"/></linearGradient>
           <linearGradient id="glassSI" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="oklch(48% 0.015 250)"/><stop offset="0.5" stop-color="oklch(60% 0.012 250)"/><stop offset="1" stop-color="oklch(44% 0.015 250)"/></linearGradient>
@@ -88,66 +59,164 @@
       </svg>
       <h1 class="wordmark">Peyton Pours</h1>
       <div class="tagline">White-Glove Bartending · Private Events</div>
-      <p class="lede">Thoughtful, detail-driven bar service for private parties, showers, and intimate gatherings in the Lake Country area. Tell me about your event and I'll be in touch with a custom quote.</p>
+      <p class="lede">Thoughtful, detail-driven bar service for private parties, showers, and intimate gatherings in the Lake Country area. Every gathering gets its own menu, its own signage, and its own set of signature pours — and they all end up in the log below.</p>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="#inquire">Request a date</a>
+        <a class="btn btn-ghost" href="#log">See past pours</a>
+      </div>
     </section>
 
-    <section class="form-wrap">
-      <div class="notice" id="notice" role="status">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="oklch(72% 0.1 20)" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="9"/><line x1="12" y1="7.5" x2="12" y2="13"/><line x1="12" y1="16.5" x2="12" y2="16.5"/>
-        </svg>
-        <p><strong>Fixed:</strong> a bug kept the form from delivering inquiries before <strong>August 7, 2026</strong>. If you reached out before then and haven't heard back, I never received it — please send it again below. Sorry for the trouble!</p>
-      </div>
-      <div class="card">
-        <div id="form-view">
-          <h2>Let's plan your gathering!</h2>
-          <form id="inquiry" action="https://formsubmit.co/peytonpours@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="New event inquiry — Peyton Pours">
-            <input type="hidden" name="_cc" value="andrewgunn31@gmail.com">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none;" aria-hidden="true">
-            <div class="row">
-              <input type="text" name="name" placeholder="Name" required>
-              <input type="tel" name="phone" placeholder="Phone">
-            </div>
-            <input type="email" name="email" placeholder="Email" required>
-            <div class="row">
-              <input type="text" name="event_date" placeholder="Event date">
-              <input type="text" name="guest_count" placeholder="Guest count">
-            </div>
-            <textarea name="details" rows="4" placeholder="Share a few more details..."></textarea>
-            <button type="submit">Send Inquiry</button>
-          </form>
-        </div>
-        <div id="thanks-view" class="thanks" style="display:none;">
-          <h2>Thank you.</h2>
-          <p>Your message is on its way. Peyton will follow up within a couple of days.</p>
-        </div>
+    <!-- ---------- Calendar / upcoming ---------- -->
+    <section class="band" id="calendar">
+      <div class="wrap">
+        <p class="kicker reveal">On the calendar</p>
+        <h2 class="section-title reveal">What&rsquo;s next</h2>
+        <p class="section-lede reveal">The next gathering on the books, and what&rsquo;s lined up behind it.</p>
+        <div id="upcoming"></div>
       </div>
     </section>
+
+    <!-- ---------- Pour log / archive ---------- -->
+    <section class="band band-alt" id="log">
+      <div class="wrap">
+        <p class="kicker reveal">The archive</p>
+        <h2 class="section-title reveal">The Pour Log</h2>
+        <p class="section-lede reveal">A running record of the parties &mdash; the menus written for them, the signage
+          printed for them, and the drinks that came out of them. Open any one to see the whole set.</p>
+        <div class="filters" id="filters"></div>
+        <div class="grid" id="log-grid"></div>
+      </div>
+    </section>
+
+    <!-- ---------- The service ---------- -->
+    <section class="band" id="service">
+      <div class="wrap">
+        <p class="kicker reveal">The service</p>
+        <h2 class="section-title reveal">What a Peyton Pours bar looks like</h2>
+        <p class="section-lede reveal">Not a hired hand behind a folding table. A bar that&rsquo;s designed for your
+          gathering specifically, set up before guests arrive and struck after they leave.</p>
+
+        <div class="cols">
+          <div class="col reveal">
+            <h3>The bar</h3>
+            <p>Full setup and breakdown, glassware, ice, tools, garnish prep, and a bartender who
+              knows the room. You handle the alcohol; everything that turns it into a drink comes
+              with me.</p>
+          </div>
+          <div class="col reveal">
+            <h3>The menu</h3>
+            <p>Two to four signature pours built around the occasion and the people drinking them,
+              with a zero-proof twin for every one. Classics stay available all night.</p>
+          </div>
+          <div class="col reveal">
+            <h3>The paper</h3>
+            <p>Custom menu cards, bar signage, and coasters designed to match the party &mdash;
+              printed, placed, and yours to keep afterward. This is the part that ends up in
+              the log.</p>
+          </div>
+        </div>
+
+        <div class="cols" style="margin-top:44px;">
+          <div class="col reveal">
+            <span class="num">1</span>
+            <h3>Tell me about it</h3>
+            <p>Date, headcount, and the vibe you&rsquo;re after. The form below is enough to start.</p>
+          </div>
+          <div class="col reveal">
+            <span class="num">2</span>
+            <h3>Menu &amp; quote</h3>
+            <p>I come back with a draft menu, a shopping list for the alcohol, and a flat quote.</p>
+          </div>
+          <div class="col reveal">
+            <span class="num">3</span>
+            <h3>Pour</h3>
+            <p>I arrive early, set up, run the bar, and leave the space the way I found it.</p>
+          </div>
+        </div>
+
+        <!-- Fall/winter lane. Intentionally understated — see README. -->
+        <aside class="gameday-inner reveal" id="gameday">
+          <div>
+            <p class="kicker kicker-field">Fall &amp; winter</p>
+            <h3>Game day pours</h3>
+            <p>Sunday afternoons are opening up for the colder months &mdash; the same bar, a shorter
+              menu, and an old fashioned station built to run itself by halftime.</p>
+          </div>
+          <a class="btn btn-ghost" href="#inquire" data-set-type="Game Day">Ask about game day</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ---------- Inquiry form ---------- -->
+    <section class="band band-alt" id="inquire">
+      <div class="form-wrap">
+        <div class="notice" id="notice" role="status">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="oklch(72% 0.1 20)" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/><line x1="12" y1="7.5" x2="12" y2="13"/><line x1="12" y1="16.5" x2="12" y2="16.5"/>
+          </svg>
+          <p><strong>Fixed:</strong> a bug kept the form from delivering inquiries before <strong>August 7, 2026</strong>. If you reached out before then and haven't heard back, I never received it — please send it again below. Sorry for the trouble!</p>
+        </div>
+        <div class="card">
+          <div id="form-view">
+            <h2>Let's plan your gathering!</h2>
+            <p class="form-lede">A few details is all I need to get started. I&rsquo;ll follow up with a
+              draft menu and a flat quote.</p>
+            <form id="inquiry" action="https://formsubmit.co/peytonpours@gmail.com" method="POST">
+              <input type="hidden" name="_subject" value="New event inquiry — Peyton Pours">
+              <input type="hidden" name="_cc" value="andrewgunn31@gmail.com">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none;" aria-hidden="true">
+              <div class="row">
+                <input type="text" name="name" placeholder="Name" required>
+                <input type="tel" name="phone" placeholder="Phone">
+              </div>
+              <input type="email" name="email" placeholder="Email" required>
+              <select name="event_type" id="event_type" aria-label="Type of event">
+                <option value="">Type of event</option>
+                <option>Bridal Shower</option>
+                <option>Baby Shower</option>
+                <option>Birthday</option>
+                <option>Graduation</option>
+                <option>Anniversary</option>
+                <option>Wedding</option>
+                <option>Holiday Party</option>
+                <option>Dinner Party</option>
+                <option>Game Day</option>
+                <option>Corporate</option>
+                <option>Something else</option>
+              </select>
+              <div class="row">
+                <input type="text" name="event_date" placeholder="Event date">
+                <input type="text" name="guest_count" placeholder="Guest count">
+              </div>
+              <textarea name="details" rows="4" placeholder="Share a few more details..."></textarea>
+              <button type="submit">Send Inquiry</button>
+            </form>
+          </div>
+          <div id="thanks-view" class="thanks" style="display:none;">
+            <h2>Thank you.</h2>
+            <p>Your message is on its way. Peyton will follow up within a couple of days.</p>
+          </div>
+        </div>
+        <p class="direct">Or reach out directly &mdash; <a href="mailto:peytonpours@gmail.com">peytonpours@gmail.com</a></p>
+      </div>
+    </section>
+
   </main>
 
-  <footer><a href="mailto:peytonpours@gmail.com">peytonpours@gmail.com</a> · © 2026 Peyton Pours</footer>
+  <footer>
+    <a href="mailto:peytonpours@gmail.com">peytonpours@gmail.com</a>
+    <span class="sep">·</span> Lake Country, Wisconsin
+    <span class="sep">·</span> &copy; 2026 Peyton Pours
+  </footer>
 
-  <script>
-    const form = document.getElementById('inquiry');
-    const button = form.querySelector('button');
-    // FormSubmit's AJAX endpoint keeps the visitor on the page; the plain
-    // endpoint in form.action is the no-JS / network-failure fallback.
-    const endpoint = form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/');
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      button.disabled = true;
-      try {
-        const res = await fetch(endpoint, { method:'POST', body:new FormData(form), headers:{Accept:'application/json'} });
-        if (res.ok) {
-          document.getElementById('notice').style.display = 'none';
-          document.getElementById('form-view').style.display = 'none';
-          document.getElementById('thanks-view').style.display = 'block';
-        } else { form.submit(); }
-      } catch { form.submit(); }
-    });
-  </script>
+  <!-- Event detail — filled in by app.js -->
+  <div class="modal" id="event-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel" id="modal-panel"></div>
+  </div>
+
+  <script src="data/events.js" defer></script>
+  <script src="app.js" defer></script>
 </body>
 </html>
